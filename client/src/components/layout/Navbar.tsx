@@ -34,7 +34,7 @@ export default function Navbar() {
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-xl">L</span>
+            <span className="text-white font-bold text-xl">LA</span>
           </div>
           <span className={cn("text-xl font-bold font-heading tracking-tight", isScrolled ? "text-primary" : "text-primary")}>
             LexHelps
@@ -51,7 +51,7 @@ export default function Navbar() {
             variant={isScrolled ? "default" : "secondary"}
             className={cn("font-semibold", !isScrolled && "bg-secondary text-white hover:bg-secondary/90")}
           >
-            Try Free
+            TRY NOW
           </Button>
         </div>
 
@@ -70,7 +70,7 @@ export default function Navbar() {
           <button onClick={() => scrollToSection('how-it-works')} className="text-left text-sm font-medium text-gray-600 p-2">How it Works</button>
           <button onClick={() => scrollToSection('features')} className="text-left text-sm font-medium text-gray-600 p-2">Features</button>
           <button onClick={() => scrollToSection('pricing')} className="text-left text-sm font-medium text-gray-600 p-2">Pricing</button>
-          <Button onClick={() => scrollToSection('pricing')} className="w-full bg-secondary hover:bg-secondary/90 text-white">Try Free</Button>
+          <Button onClick={() => scrollToSection('pricing')} className="w-full bg-secondary hover:bg-secondary/90 text-white">TRY NOW</Button>
         </div>
       )}
     </nav>
