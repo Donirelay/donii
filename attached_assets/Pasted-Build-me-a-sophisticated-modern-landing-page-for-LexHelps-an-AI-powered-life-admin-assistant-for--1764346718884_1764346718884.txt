@@ -1,0 +1,275 @@
+Build me a sophisticated, modern landing page for LexHelps - an AI-powered life admin assistant for foreign residents and expats.
+
+=== BRAND IDENTITY ===
+- Product: LexHelps
+- Tagline: "From confusion to clarity in 10 seconds"
+- Core promise: Scan any official document, understand it instantly in your language
+- Target audience: Expats, immigrants, international students living abroad (primarily Germany & USA)
+- Tone: Empathetic, calm, reassuring, modern, trustworthy
+- Colors: 
+  * Primary: Deep blue (#1E40AF) - trust, clarity, calm
+  * Secondary: Warm orange (#F59E0B) - relief, solution, energy
+  * Accent: Soft green (#10B981) - completion, success
+  * Background: Clean white/light gray (#F9FAFB)
+  * Text: Dark gray (#1F2937)
+
+=== PAGE STRUCTURE ===
+
+HERO SECTION:
+- Headline: "Stop spending hours trying to understand official letters"
+- Subheadline: "Scan any document. Get instant clarity in your language. Know exactly what to do."
+- Visual: Animated sequence showing:
+  1. A phone scanning a German official letter (with subtle scan line animation)
+  2. Document being analyzed (particles/dots effect)
+  3. Clear English explanation appearing on screen
+  All within a modern phone mockup frame
+- Two CTAs: 
+  * Primary button: "Try Free - No Credit Card" (orange, prominent)
+  * Secondary: "See How It Works ↓" (subtle, scrolls to demo)
+
+PROBLEM SECTION:
+- Headline: "You're smart. Educated. Capable. So why does bureaucracy make you feel stupid?"
+- 5 pain point cards (grid layout, subtle hover effects):
+  1. 😰 "Is this urgent?" - Fear of missing deadlines
+  2. ❓ "What does this mean?" - Google Translate gives words, not understanding
+  3. ⏰ "3 hours later..." - Still unsure after Reddit deep-dive
+  4. 💸 "€80 for one letter?" - Translators are expensive
+  5. 😔 "Asking friends again..." - Guilt of being a burden
+- Each card should have icon, title, short description
+- Background: Subtle red/orange gradient overlay
+
+THE TRANSFORMATION SECTION:
+- Headline: "Here's what changes with LexHelps"
+- Before/After comparison (side-by-side on desktop, stacked on mobile):
+
+BEFORE (left side, gray/muted):
+- 📬 Letter arrives → Panic
+- ⏰ 3 hours of Google + Reddit
+- 😰 Still uncertain
+- 💰 €80 for translator
+- 😴 Lose sleep worrying
+
+AFTER (right side, colorful/vibrant):
+- 📬 Letter arrives → Scan in app
+- ⚡ 10 seconds to clarity
+- ✅ Know exactly what to do
+- 💰 €10/month unlimited
+- 😌 Peace of mind
+
+HOW IT WORKS SECTION:
+- Headline: "From letter to action in 3 steps"
+- 3 animated cards (appear on scroll):
+  
+  STEP 1: SCAN
+  - Icon: Phone camera scanning document
+  - "Take photo of any official document"
+  - "Works in any language: German, French, Dutch, Spanish..."
+  
+  STEP 2: UNDERSTAND
+  - Icon: Brain/lightbulb
+  - "AI explains in 10 seconds:"
+  - Bullet points appearing one by one:
+    * What this document is
+    * What you need to do
+    * Any deadlines
+    * What happens if you ignore it
+  
+  STEP 3: COMPLETE
+  - Icon: Checklist with checkmarks
+  - "Get clear action steps"
+  - "Auto-archive documents"
+  - "Track deadlines automatically"
+  - "Never miss important dates"
+
+FEATURES SECTION (with icons):
+- Headline: "Everything you need to handle life admin abroad"
+- 5 feature cards in a grid:
+
+1. 📄 DOCUMENT IQ
+"Instant document analysis"
+Upload any official letter, contract, or form. AI reads and explains it in your language.
+
+2. 🗂️ SMART ARCHIVE
+"Never lose a document again"
+Automatically organized by type. Searchable. Always accessible.
+
+3. ⏰ DEADLINE GUARDIAN
+"Never miss important dates"
+Auto-extract deadlines from documents. Get reminders. Sync to calendar.
+
+4. 💬 CONTEXT-AWARE AI
+"Ask anything about YOUR situation"
+AI knows your uploaded documents. Get personalized answers, not generic advice.
+
+5. 👥 COMMUNITY WISDOM
+"Learn from others' experiences"
+See how people handled similar situations. Verified stories. Real solutions.
+
+SOCIAL PROOF SECTION:
+- Headline: "Join 1,000+ expats who stopped stressing about bureaucracy"
+- 3 testimonial cards (with photos/avatars):
+
+1. "Before LexHelps, I spent €200/month on translators. Now €10/month and I'm actually independent. Best money I spend." 
+   - Maria, 28, Spain → Berlin ⭐⭐⭐⭐⭐
+
+2. "Got a Finanzamt letter at 9pm Sunday. Panicked. Scanned it in LexHelps. 'No action needed.' Relief is priceless."
+   - Raj, 32, India → Munich ⭐⭐⭐⭐⭐
+
+3. "I don't dread my mailbox anymore. Every letter gets scanned immediately. I finally feel capable living here."
+   - Sarah, 30, USA → Frankfurt ⭐⭐⭐⭐⭐
+
+STATS SECTION (counters that animate on scroll):
+- "1,247 documents analyzed"
+- "150 hours saved per user/year"
+- "€4,200 average savings per year"
+- "92% feel less anxious about official mail"
+
+PRICING SECTION:
+- Headline: "Less than one translator call"
+- Two pricing cards (side by side):
+
+FREE:
+- 3 documents per month
+- Basic explanations
+- Community access
+- CTA: "Start Free"
+
+PRO - €10/month:
+- Unlimited documents
+- Full AI analysis
+- Deadline tracking & reminders
+- Priority support
+- Document archive (unlimited)
+- CTA: "Try Free for 14 Days" (prominent)
+
+- Below pricing: "No credit card required for free trial"
+
+FAQ SECTION:
+- Headline: "Questions?"
+- Accordion-style collapsible answers:
+
+Q: How accurate is the AI?
+A: Our AI is trained on 10,000+ official documents and has 95%+ accuracy. For complex legal situations, we recommend consulting a professional.
+
+Q: What languages do you support?
+A: Documents can be in any language. Explanations available in English, Spanish, French, Arabic, Hindi, Chinese, Portuguese, Turkish, and more.
+
+Q: Is my data secure?
+A: Yes. End-to-end encryption. Your documents are never shared. GDPR compliant.
+
+Q: Does this replace a lawyer?
+A: For routine documents (tax letters, insurance notices, registration forms), yes. For legal disputes or complex cases, we recommend professional help.
+
+Q: Can I cancel anytime?
+A: Yes. No contracts. Cancel anytime from your account settings.
+
+FINAL CTA SECTION:
+- Headline: "Stop wasting hours. Start living."
+- Subheadline: "Join 1,000+ expats who got their life back"
+- Large CTA button: "Try Free - No Credit Card"
+- Trust badges below:
+  * "🔒 Secure & Private"
+  * "🌍 15+ Languages"
+  * "⚡ 10-Second Clarity"
+  * "❤️ Made by an expat, for expats"
+
+FOOTER:
+- LexHelps logo
+- Tagline: "From confusion to clarity"
+- Links:
+  * Product (How it Works, Pricing, Features)
+  * Company (About, Blog, Contact)
+  * Legal (Privacy Policy, Terms of Service)
+  * Social (Twitter, LinkedIn, Instagram)
+- "© 2024 LexHelps. Built with ❤️ for expats everywhere."
+
+=== DESIGN REQUIREMENTS ===
+
+1. MODERN & CLEAN:
+- Generous white space
+- Clean typography (use Inter or similar modern sans-serif)
+- Subtle shadows and depth (not flat, not heavy)
+- Smooth scroll animations (elements fade in as you scroll)
+- Micro-interactions on hover
+
+2. MOBILE-FIRST:
+- Fully responsive
+- Touch-friendly buttons (min 44px height)
+- Hamburger menu on mobile
+- Stacked layouts on small screens
+
+3. ANIMATIONS:
+- Hero section: Document scan animation (subtle, not distracting)
+- Stats: Count-up animation when scrolled into view
+- Feature cards: Fade in from bottom as user scrolls
+- Testimonials: Subtle slide-in effect
+- All animations should be smooth (60fps), use CSS transforms
+
+4. ACCESSIBILITY:
+- High contrast ratios (WCAG AA compliant)
+- Alt text for all images
+- Keyboard navigable
+- Screen reader friendly
+- Focus states on interactive elements
+
+5. INTERACTIONS:
+- Sticky header that shrinks on scroll
+- "Try Free" button should pulse subtly (draw attention)
+- Pricing cards: Highlight "Pro" plan with subtle glow
+- FAQ accordion: Smooth expand/collapse
+- Form validation with helpful error messages
+
+6. PERFORMANCE:
+- Lazy load images
+- Optimize all assets
+- Fast page load (<2 seconds)
+- Smooth 60fps animations
+
+7. UNIQUE TOUCHES:
+- Add a subtle animated gradient background to hero section
+- Floating particles effect behind hero (very subtle, not distracting)
+- Before/After comparison slider (user can drag to see difference)
+- Document scan animation should look realistic (scan line moving down)
+- Use micro-copy that's empathetic: "We get it. Bureaucracy sucks. We're here to help."
+
+=== TECHNICAL REQUIREMENTS ===
+- Modern HTML5, CSS3, vanilla JavaScript
+- Use CSS Grid and Flexbox for layout
+- Smooth scroll behavior
+- Intersection Observer API for scroll animations
+- localStorage to remember if user has visited (show different message on return)
+- Add a simple lead capture form in hero section:
+  * Email input
+  * "Get Early Access" button
+  * Store submissions in a simple JSON file or log to console
+
+=== COPY TONE ===
+Throughout the site, use:
+- Short, punchy sentences
+- Active voice
+- Empathetic language ("We know...", "You shouldn't have to...")
+- Specific examples (not "documents" but "Finanzamt letters, TK insurance notices")
+- Numbers and data (builds trust)
+- Emotional validation ("It's not your fault bureaucracy is confusing")
+
+=== CALL-TO-ACTION STRATEGY ===
+Every section should end with a micro-CTA:
+- After problem section: "There's a better way ↓"
+- After how it works: "Try it now - it's free"
+- After features: "See it in action"
+- After testimonials: "Join them"
+- After pricing: "Start your free trial"
+
+Make the CTAs feel natural, not pushy.
+
+=== BONUS FEATURES (if time permits) ===
+- Add a live demo/playground: User can upload a sample document (you provide examples) and see instant analysis
+- Add a chatbot in bottom right: "Have questions? Ask us anything"
+- Add country selector: "Where do you live?" → Slightly customize copy (Germany vs USA)
+- Add a simple blog section teaser: "Latest guides" with 3 blog post cards
+
+Build this as a single-page application with smooth scrolling between sections. Make it feel premium, trustworthy, and calming - like the product itself. The design should reduce anxiety, not create it.
+
+Use modern web technologies. Make it fast. Make it beautiful. Make it convert.
+
+Go.
